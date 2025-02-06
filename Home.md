@@ -25,4 +25,4 @@ UI/UX guidelines and wireframes...
 
 # Project Management
 
-We use [Trello](https://trello.com/) for managing our tasks. Check our [Project Board](https://trello.com/b/TcbAjAW3/sparknotes).
+We use [Trello](https://trello.com/) for managing our tasks. Check our [Project Board](https://trello.com/b/Z4MtV8Z6/spark-notes).
